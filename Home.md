@@ -1,0 +1,2 @@
+Welcome to the IGN-Code-Foo wiki!
+Discovered that I was missing the primary key on Thumbnails, foreign key constraints on GUID and need to alter the order that data is inserted to account for the foreign key being present before inserting into the thumbnails.  I do not want to alter my original application but I wanted to account for those changes and improve open my work.  I have created a separate branch for these changes.  Will merge after completion of the IGN application process. 
